@@ -13,7 +13,6 @@
 **🔗 Live Demo:** https://novri3h.github.io/TU-WorkSpace/
 
 ## LOGIN
-- Admin
   Username: admin
   Password: admin123
 
