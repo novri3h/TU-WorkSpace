@@ -2,6 +2,8 @@
 
 > **Ruang Kerja Digital Tata Usaha (TU) Sekolah** — Sistem manajemen persuratan, loket layanan siswa, dan inventaris ATK berbasis web, ringan, dan jalan langsung di browser.
 
+<img width="959" height="487" alt="Screenshot 2026-12-31 075153" src="https://github.com/user-attachments/assets/f61da6d6-0c6f-487f-94b7-98e9392638fd" />
+
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 ![Platform](https://img.shields.io/badge/platform-Web%20%7C%20GitHub%20Pages-blue)
 ![Stack](https://img.shields.io/badge/stack-HTML5%20%2B%20CSS3%20%2B%20JS-orange)
