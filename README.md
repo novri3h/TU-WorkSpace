@@ -26,15 +26,6 @@ Semua data disimpan di **LocalStorage** browser, sehingga cocok dipakai sebagai 
 
 ---
 
-## 📸 Tampilan
-
-![Dasbor Harian TU-WorkSpace](docs/screenshot-dasbor.png)
-*Tangkapan layar: Dasbor Harian (31 Des 2026) — KPI operasional, surat mendekati tenggat, dan berkas siap diambil.*
-
-> 💡 *Upload screenshot kamu ke folder `docs/` lalu ganti nama file di atas, atau tempel langsung gambar dari GitHub.*
-
----
-
 ## ✨ Fitur Utama
 
 ### 🧭 Dasbor Harian
