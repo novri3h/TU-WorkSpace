@@ -95,25 +95,30 @@ Semua data (surat, tiket, ATK, user, pengaturan) disimpan di LocalStorage browse
 Tidak ada data yang dikirim ke server — aman untuk demo & latihan.
 Data bersifat per‑perangkat/per‑browser: ganti perangkat/browser = data baru (gunakan Cetak Rekap / ekspor bila perlu arsip).
 Tombol Reset Data Dummy memulihkan contoh bawaan.
+
 🗺️ Roadmap
 Ekspor/Impor data (JSON) untuk backup & pindah perangkat.
 Ekspor rekap ke PDF/Excel otomatis.
 QR Code pada tiket untuk pelacakan status oleh siswa.
 Multi‑sekolah / multi‑loket.
 Opsi sinkronisasi ke backend ringan (PHP + MySQL) bila dibutuhkan.
+
 🤝 Kontribusi
 Kontribusi sangat diterima! Untuk perubahan besar:
 Fork repo → buat branch fitur (git checkout -b fitur/baru).
 Commit perubahan (git commit -m 'Tambah fitur X').
 Push ke branch (git push origin fitur/baru).
 Buka Pull Request.
+
 📄 Lisensi
 Distribusi di bawah lisensi MIT — lihat LICENSE untuk detail.
+
 👤 Author
 Tri Hartono — novri3h
 Content Creator · Blogger · Web & Android Developer (PHP · SQL · VB · Android)
 🐙 GitHub: @novri3h
 🌐 Demo: TU‑WorkSpace
+
 Hello Visitors, this is my feed — thanks for stopping by! ⭐ Jika proyek ini bermanfaat, pertimbangkan untuk memberi Star dan Follow.
 Dibuat dengan ☕ & semangat melayani — TU‑WorkSpace © 2026.
 
